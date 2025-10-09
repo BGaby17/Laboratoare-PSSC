@@ -28,22 +28,10 @@ class Program
                     Console.Write("Tip cantitate u/k: ");
                     string tip = Console.ReadLine();
 
-                    IQuantity catiate;
-                    if (tip == "u")
-                    {
-                        Console.Write("Cate bucati: ");
-                        int bucati = int.Parse(Console.ReadLine());
-                        catiate = new UnitQuantity(bucati);
-                    }
-                    else
-                    {
-                        Console.Write("Cate kilograne: ");
-                        int catitate = int.Parse(Console.ReadLine());
-                        catiate = new UnitQuantity(catitate);
-                    }
+                    IQuantity catiate = GetCantitate(tip);
                     
                     obiet.AdugareProdus(new Produs(num, pret),catiate); 
-                    
+                        
                     break;
                 case "2":
                     Console.Write("Numele produsului care vrei s-al stergeti: ");
@@ -63,4 +51,29 @@ class Program
         }
         
     }
+    
+    public static IQuantity GetCantitate(string tip)
+    {
+        return tip switch
+        {
+            "u" => GetUnitQuantity(),
+            "k" => GetKiloQuantity(),
+            _   => throw new ArgumentException("Tip invalid! Foloseste 'u' sau 'k'.")
+        };
+    }
+
+    private static IQuantity GetUnitQuantity()
+    {
+        Console.Write("Cate bucati: ");
+        int bucati = int.Parse(Console.ReadLine());
+        return new UnitQuantity(bucati);
+    }
+
+    private static IQuantity GetKiloQuantity()
+    {
+        Console.Write("Cate kilograme: ");
+        decimal kilograme = decimal.Parse(Console.ReadLine());
+        return new KilogramQuantity(kilograme); 
+    }
+    
 }

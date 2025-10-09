@@ -2,6 +2,6 @@
 
 public interface IQuantity
 {
-    int GetValue();
+
     String ToString();
 }

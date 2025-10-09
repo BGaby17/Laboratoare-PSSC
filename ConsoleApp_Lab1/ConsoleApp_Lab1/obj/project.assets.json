@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "F:\\UPT\\Anul IV\\Semestrul 1\\PSSC\\Laboratore\\ConsoleApp_Lab1\\ConsoleApp_Lab1\\ConsoleApp_Lab1.csproj",
+      "projectUniqueName": "F:\\UPT\\Anul IV\\Semestrul 1\\PSSC\\Laboratoare-PSSC\\ConsoleApp_Lab1\\ConsoleApp_Lab1\\ConsoleApp_Lab1.csproj",
       "projectName": "ConsoleApp_Lab1",
-      "projectPath": "F:\\UPT\\Anul IV\\Semestrul 1\\PSSC\\Laboratore\\ConsoleApp_Lab1\\ConsoleApp_Lab1\\ConsoleApp_Lab1.csproj",
+      "projectPath": "F:\\UPT\\Anul IV\\Semestrul 1\\PSSC\\Laboratoare-PSSC\\ConsoleApp_Lab1\\ConsoleApp_Lab1\\ConsoleApp_Lab1.csproj",
       "packagesPath": "C:\\Users\\BGaby17\\.nuget\\packages\\",
-      "outputPath": "F:\\UPT\\Anul IV\\Semestrul 1\\PSSC\\Laboratore\\ConsoleApp_Lab1\\ConsoleApp_Lab1\\obj\\",
+      "outputPath": "F:\\UPT\\Anul IV\\Semestrul 1\\PSSC\\Laboratoare-PSSC\\ConsoleApp_Lab1\\ConsoleApp_Lab1\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "F:\\Informatica\\Visual Studio\\Shared\\NuGetPackages"
