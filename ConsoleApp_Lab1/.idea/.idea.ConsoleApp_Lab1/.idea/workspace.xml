@@ -8,28 +8,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0787d881-625f-49c0-84e7-f20d9a818e8f" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/IQuantity.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/IQuantity.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/KilogramQuantity.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/KilogramQuantity.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/ProdusCos.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/ProdusCos.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/bin/Debug/net9.0/ConsoleApp_Lab1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/bin/Debug/net9.0/ConsoleApp_Lab1.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/bin/Debug/net9.0/ConsoleApp_Lab1.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/bin/Debug/net9.0/ConsoleApp_Lab1.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/ConsoleApp_Lab1.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/ConsoleApp_Lab1.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.assets.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.csproj.FileListAbsolute.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.genruntimeconfig.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.genruntimeconfig.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ConsoleApp_Lab1.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ref/ConsoleApp_Lab1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/ref/ConsoleApp_Lab1.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/refint/ConsoleApp_Lab1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/Debug/net9.0/refint/ConsoleApp_Lab1.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/project.packagespec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/rider.project.model.nuget.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp_Lab1/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.ConsoleApp_Lab1/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ConsoleApp_Lab1/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -116,6 +96,7 @@
       <workItem from="1759988229919" duration="2557000" />
       <workItem from="1759992317004" duration="681000" />
       <workItem from="1759993183279" duration="767000" />
+      <workItem from="1760004085423" duration="891000" />
     </task>
     <servers />
   </component>
