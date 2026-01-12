@@ -1,6 +1,0 @@
-@PSSC.Api_HostAddress = http://localhost:5185
-
-GET {{PSSC.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
